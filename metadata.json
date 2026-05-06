@@ -1,0 +1,6 @@
+{
+  "name": "AI Scenario Simulator",
+  "description": "A minimal simulation tool that predicts possible outcomes of various situations using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
